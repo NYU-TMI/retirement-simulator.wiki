@@ -1,7 +1,4 @@
-# Admin Panel
-
-
-## Navigations
+## Navigation
 links | description 
 ----|------
 Download CSV file | ...
