@@ -78,7 +78,7 @@ value | meaning
 2 | Novice 
 3 | Intermediate 
 4 | Expert 
-5 | Not sure
+0 | Not sure
 
 ### Retirement Plan Key
 
