@@ -9,6 +9,35 @@ Download average fund percentages CSV file | ...
 Bonus workers not already bonused | ...
 Fix MTurk Worker IDs | ...  
 
+## Condition Key
+
+condition number | description 
+----|------
+1 | Control
+2 | Interactive label
+3 | Static label
+4 | Short label
+5 | Interactive no recommendation
+6 | Required interactive recommendation, clear fields
+7 | Required interactive recommendation, don't clear field
+8 | Survey
+9 | Interactive
+10 | Interactive
+11 | Vanguard-like condition 
+12 | Required interactive no-recommendation
+13 | Static no-rec
+14 | Prospectus with comments
+15 | Prospectus without comments (Control, traditional prospectus)
+16 | Expert statement, expert advice
+17 | Social statement, social advice
+18 | Social statement, expert advice
+29 | Expert statement, social advice
+20 | Modular design 
+21 | FAQ
+22 | Calculator
+23 | Annotations, positive valence
+24 | Annotations, negative valence
+25 | Annotations, balanced valence
 
 ## Table Key
 
